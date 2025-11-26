@@ -1,0 +1,17 @@
+{
+  "sqltools.connections": [
+    {
+      "name": "services_hopital",
+      "driver": "MySQL",
+      "server": "localhost",
+      "port": 3306,
+      "database": "",
+      "username": "root",
+      "password": "",
+      "connectionTimeout": 10000
+    }
+  ]
+}
+
+
+
